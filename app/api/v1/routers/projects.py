@@ -8,6 +8,7 @@ from app.api.v1.deps import get_db
 from app.models.domain import Project
 from app.schemas.project import ProjectCreate, ProjectUpdate, ProjectWithTasksRead
 from app.services.project_service import ProjectService
+from app.services.task_service import TaskService
 
 router = APIRouter(prefix="/projects", tags=["Projects"])
 
